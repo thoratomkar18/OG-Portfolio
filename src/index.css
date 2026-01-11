@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Dark Mode Palette - Purple Theme */
+  --bg-dark: #0a0514;
+  --bg-gradient-start: #1a0b2e;
+  --bg-gradient-end: #0a0514;
+  --bg-card: rgba(22, 17, 40, 0.7);
+  --bg-card-hover: rgba(30, 26, 50, 0.8);
+
+  --primary-glow: linear-gradient(135deg, #b44aff 0%, #6f42c1 100%);
+  --accent-blue: #5a67d8;
+  --accent-purple: #b44aff;
+  --accent-magenta: #ff00ff;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a0aec0;
+
+  --glass-border: 1px solid rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+  --font-main: 'Outfit', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(to top, #262362 0%, #190027 100%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  overflow-x: hidden;
+}
+
+/* Glassmorphism Utilities */
+.glass {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+.glass-nav {
+  background: rgba(10, 14, 23, 0.8);
+  backdrop-filter: blur(20px);
+  border-bottom: var(--glass-border);
+}
+
+.text-gradient {
+  background: var(--primary-glow);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
